@@ -48,6 +48,6 @@ Etapa 3:
 
 
 
-## ConclusÃ£o
+## Conclusão
 A implementação de ferramentas na empresa FarmaPopular tem como esperado visibilidade detalhada dos gastos, permitindo identificar padrões e prever custos futuros, o que aumentarão a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilizaÃ§Ã£o das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
