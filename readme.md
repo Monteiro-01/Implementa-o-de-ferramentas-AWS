@@ -52,10 +52,3 @@ Etapa 3:
 A implementação de ferramentas na empresa FarmaPopular tem como esperado visibilidade detalhada dos gastos, permitindo identificar padrões e prever custos futuros, o que aumentarão a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilizaçãoo das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
 
-## Referências
-
-- AWS Cost Explorer: [Documentação Oficial](https://docs.aws.amazon.com/cost-explorer/latest/userguide/what-is-cost-explorer.html)
-- AWS Trusted Advisor: [Documentação Oficial](https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html)
-- AWS Compute Optimizer: [Documentação Oficial](https://docs.aws.amazon.com/compute-optimizer/latest/ug/what-is-compute-optimizer.html)
-
-
